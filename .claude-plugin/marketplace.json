@@ -1,0 +1,17 @@
+{
+  "name": "megabagus-cerita-absurd-3d",
+  "owner": {
+    "name": "Mega Bagus Herlambang (megabagus)",
+    "url": "https://github.com/pendekarAI"
+  },
+  "metadata": {
+    "description": "Skill dari megabagus: Cerita Absurd 3D, video kartun 3D dari satu ide."
+  },
+  "plugins": [
+    {
+      "name": "cerita-absurd-3d-by-megabagus",
+      "source": "./plugin",
+      "description": "Ubah satu ide konyol menjadi video vertikal 3D kartun bernarasi: naskah, tokoh 3D, kamera satu take, suara, SFX, musik, dan caption. Dibuat dengan kode lewat Blender, tanpa video model. Berbahasa Indonesia."
+    }
+  ]
+}

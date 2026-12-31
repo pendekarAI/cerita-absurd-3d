@@ -1,0 +1,20 @@
+{
+  "name": "cerita-absurd-3d-by-megabagus",
+  "description": "Ubah satu ide konyol menjadi video vertikal 3D kartun bernarasi: naskah, tokoh 3D, kamera satu take, suara, SFX, musik, dan caption. Dibuat dengan kode lewat Blender, tanpa video model. Berbahasa Indonesia.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mega Bagus Herlambang (megabagus)",
+    "url": "https://github.com/pendekarAI"
+  },
+  "homepage": "https://github.com/pendekarAI/cerita-absurd-3d",
+  "repository": "https://github.com/pendekarAI/cerita-absurd-3d",
+  "license": "PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0",
+  "keywords": [
+    "blender",
+    "3d",
+    "animasi",
+    "reels",
+    "video",
+    "indonesia"
+  ]
+}

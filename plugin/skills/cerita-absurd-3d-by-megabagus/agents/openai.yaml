@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cerita Absurd 3D by Megabagus"
+  short_description: "Satu ide konyol jadi video 3D kartun vertikal"
+  default_prompt: "Gunakan $cerita-absurd-3d-by-megabagus untuk membuat video cerita absurd tentang kambing hitam."
+policy:
+  allow_implicit_invocation: true

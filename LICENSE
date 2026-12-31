@@ -1,0 +1,67 @@
+Cerita Absurd 3D by Megabagus
+https://github.com/pendekarAI/cerita-absurd-3d
+
+Required Notice: Copyright (c) 2026 Mega Bagus Herlambang (megabagus) (https://github.com/pendekarAI/cerita-absurd-3d)
+
+RINGKASAN (Bahasa Indonesia, tidak mengikat; teks yang mengikat ada di bawah)
+
+- TIDAK BOLEH DIPAKAI UNTUK KEPENTINGAN KOMERSIAL TANPA IZIN TERTULIS DARI
+  PEMILIK (Mega Bagus Herlambang). Ini berlaku untuk skill, kode, panduan, DAN
+  video yang dibuat dengan skill ini.
+- Boleh dipakai gratis untuk keperluan non-komersial: pribadi, belajar, riset,
+  hobi, pendidikan (sekolah, kampus, pelatihan tanpa bayaran), lembaga nirlaba,
+  dan instansi pemerintah, asal kredit dan file lisensi ini ikut disertakan.
+- Contoh pemakaian KOMERSIAL yang perlu izin: membuat video untuk klien atau
+  pekerjaan berbayar, iklan atau promosi perusahaan, pelatihan atau kursus
+  berbayar, menjual video/template, memasukkan skill atau kodenya ke produk,
+  layanan, atau aplikasi yang menghasilkan uang.
+- Izin komersial bisa diminta ke pemilik (lihat bagian 4).
+
+------------------------------------------------------------------------------
+
+1. CODE - PolyForm Noncommercial License 1.0.0
+
+The software in this repository (the scripts in
+plugin/skills/cerita-absurd-3d-by-megabagus/scripts/, the example scene code in
+plugin/skills/cerita-absurd-3d-by-megabagus/contoh/ and the plugin
+manifests) is licensed under the PolyForm Noncommercial License 1.0.0.
+Full text: LICENSES/PolyForm-Noncommercial-1.0.0.txt and
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Licensor: Mega Bagus Herlambang (megabagus)
+
+2. GUIDES, PROMPTS AND IMAGES - CC BY-NC 4.0
+
+All Markdown (.md) files, and the example script and image
+(plugin/skills/cerita-absurd-3d-by-megabagus/contoh/jam-karet/naskah.txt and hasil.jpg) are
+licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License. Full text: LICENSES/CC-BY-NC-4.0.txt and
+https://creativecommons.org/licenses/by-nc/4.0/
+Attribution: "Cerita Absurd 3D by Megabagus - https://github.com/pendekarAI/cerita-absurd-3d"
+
+3. VIDEOS YOU MAKE
+
+Your own content in a video (your footage, voice, script, data, images and
+music) remains yours. You may use videos made with this skill for any
+noncommercial purpose. Any commercial use of such a video, including client
+work, paid engagements, advertising or marketing for a business, paid courses
+or trainings, and selling or licensing videos or templates, requires a separate
+written commercial license from the licensor.
+
+4. COMMERCIAL LICENSE
+
+Commercial use of any part of this repository, or of videos made with it, is
+not permitted without prior written permission from the licensor. To request a
+commercial license, open an issue at https://github.com/pendekarAI/cerita-absurd-3d/issues
+(title: "Izin komersial" / "Commercial license") or contact the licensor via
+https://megabagus.id.
+
+5. THIRD-PARTY
+
+The font plugin/skills/cerita-absurd-3d-by-megabagus/assets/fonts/montserrat-tebal.ttf
+(Montserrat Bold, Copyright 2011 The Montserrat Project Authors,
+https://github.com/JulietaUla/Montserrat) is licensed under the SIL Open Font
+License 1.1 (LICENSES/OFL-1.1.txt), not under the terms above.
+
+Blender, ffmpeg, edge-tts, faster-whisper and the other tools this skill calls
+are NOT included in this repository and keep their own licenses and terms.
